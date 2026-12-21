@@ -1,0 +1,160 @@
+:root {
+  --bg-page: #070b14;
+  --bg-card: #0d1526;
+  --bg-notice: #111c33;
+  --border: #1e2d4d;
+  --text-main: #f8fafc;
+  --text-muted: #cbd5e1;
+  --accent: #ffffff;
+  --accent-text: #070b14;
+  --btn-secondary-bg: #16233d;
+  --btn-secondary-hover: #1e3054;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 2rem;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.app-icon {
+  display: block;
+  margin: 0 auto 1rem;
+  border-radius: 14px;
+  object-fit: contain;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.5rem;
+}
+
+.tagline {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  max-width: 540px;
+  margin: 0 auto;
+}
+
+.section {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+h2 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--accent);
+}
+
+.feature-list {
+  list-style: disc;
+  padding-left: 1.25rem;
+  color: var(--text-muted);
+}
+
+.feature-list li {
+  margin-bottom: 0.4rem;
+}
+
+.feature-list li:last-child {
+  margin-bottom: 0;
+}
+
+.download-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 1rem 1.25rem;
+  border-radius: 10px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 1.05rem;
+  font-weight: 600;
+  transition: background-color 0.15s ease, opacity 0.15s ease;
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: var(--accent-text);
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-secondary {
+  background-color: var(--btn-secondary-bg);
+  color: var(--accent);
+  border: 1px solid var(--border);
+}
+
+.btn-secondary:hover {
+  background-color: var(--btn-secondary-hover);
+}
+
+.install-steps p {
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.install-steps p:last-child {
+  margin-bottom: 0;
+}
+
+.install-steps a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+.notice {
+  background-color: var(--bg-notice);
+}
+
+.notice p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 2rem;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+@media (min-width: 560px) {
+  .download-buttons {
+    flex-direction: row;
+  }
+}
