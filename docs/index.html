@@ -5,51 +5,57 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Remote PC</title>
   <link rel="icon" href="assets/app.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
   <main class="container">
-    <header class="header">
-      <img src="assets/app.ico" alt="Ikon Remote PC" class="app-icon" width="64" height="64">
+    <header class="hero">
+      <div class="icon-wrap">
+        <img src="assets/app.ico" alt="Ikon Remote PC" class="app-icon" width="72" height="72">
+      </div>
       <h1>Remote PC</h1>
       <p class="tagline">Kontrol laptop Windows dari HP Android lewat jaringan lokal, tanpa internet.</p>
     </header>
 
-    <section class="section" aria-labelledby="fitur-title">
-      <h2 id="fitur-title">Fitur</h2>
-      <ul class="feature-list">
-        <li>Universal remote dan mode presentasi</li>
-        <li>Joystick mode</li>
-        <li>Screen mirroring</li>
-        <li>Transfer file</li>
-        <li>Clipboard</li>
-        <li>Hotspot laptop</li>
-      </ul>
-    </section>
-
-    <section class="section" aria-labelledby="download-title">
+    <section class="glass-card download-card" aria-labelledby="download-title">
       <h2 id="download-title">Download</h2>
       <div class="download-buttons">
-        <a href="https://github.com/akbarlindo-09/remotepc/releases/latest/download/RemotePC.apk" class="btn btn-primary" download>
-          Download untuk Android (APK)
+        <a href="https://github.com/akbarlindo-09/remotepc/releases/latest/download/RemotePC.apk" class="btn btn-android" download>
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.43 11.43 0 0 0-8.94 0L5.65 5.67c-.19-.29-.55-.38-.84-.22-.3.16-.42.54-.26.85l1.84 3.18C3.52 11.09 1.62 14.07 1.33 17.5h21.34c-.29-3.43-2.19-6.41-5.07-8.02zM7 14.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm10 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/>
+          </svg>
+          <span>Download untuk Android (APK)</span>
         </a>
-        <a href="https://github.com/akbarlindo-09/remotepc/releases/latest/download/RemotePC.exe" class="btn btn-secondary" download>
-          Download untuk Windows (EXE)
+        <a href="https://github.com/akbarlindo-09/remotepc/releases/latest/download/RemotePC.exe" class="btn btn-windows" download>
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M3 5.45L10.94 4.3v7.33H3V5.45zm0 13.1l7.94 1.15v-7.24H3v6.09zm8.88 1.29L21 21v-8.54h-9.12v7.38zm0-15.68v7.47H21V3l-9.12 1.16z"/>
+          </svg>
+          <span>Download untuk Windows (EXE)</span>
         </a>
       </div>
-      <p class="notice">Kalau unduhan tidak mulai, buka daftar versi di <a href="https://github.com/akbarlindo-09/remotepc/releases">sini</a>.</p>
+      <div class="fallback-row">
+        <p class="fallback-text">Kalau unduhan tidak mulai, buka daftar versi di <a href="https://github.com/akbarlindo-09/remotepc/releases" class="fallback-link">sini</a>.</p>
+      </div>
     </section>
 
-    <section class="section" aria-labelledby="install-title">
+    <section class="glass-card" aria-labelledby="install-title">
       <h2 id="install-title">Cara Pasang</h2>
       <div class="install-steps">
-        <p><strong>Windows:</strong> Pasang <a href="https://dotnet.microsoft.com/en-us/download/dotnet/10.0" target="_blank" rel="noopener noreferrer">.NET 10 Desktop Runtime</a> sekali saja, lalu jalankan file EXE.</p>
         <p><strong>Android:</strong> Unduh APK, izinkan pasang dari sumber lain, lalu pasang.</p>
         <p>Hubungkan HP dan laptop ke WiFi yang sama atau hotspot laptop, lalu pindai QR di aplikasi Windows.</p>
       </div>
     </section>
 
-    <section class="section notice" aria-labelledby="notice-title">
+    <section class="glass-card notice-card" aria-labelledby="notice-title">
       <h2 id="notice-title">Catatan</h2>
       <p>Karena aplikasi baru dan belum dikenal, Windows SmartScreen dan Play Protect bisa menampilkan peringatan. Pilih <strong>More info</strong> lalu <strong>Run anyway</strong> di Windows, dan <strong>Install anyway</strong> di Android.</p>
     </section>
